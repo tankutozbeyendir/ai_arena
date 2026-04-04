@@ -52,6 +52,24 @@ gem 'rolify', '~> 6.0.1'
 gem "devise", "~> 5.0.3"
 
 group :development, :test do
+  # A library for setting up test objects as factories [https://github.com/thoughtbot/factory_bot_rails]
+  gem 'factory_bot_rails', '~> 6.5.1'
+
+  # A library for generating fake data, such as names, addresses, and phone numbers [https://github.com/faker-ruby/faker]
+  gem 'faker', '~> 3.6.1'
+
+  # The testing framework for Rails [https://github.com/rspec/rspec-rails]
+  gem 'rspec-rails', '~> 8.0.4'
+
+  # A Ruby static code analyzer (linter) and code formatter [https://github.com/rubocop/rubocop]
+  gem 'rubocop', '~> 1.86.0'
+
+  # A RuboCop extension focused on code performance [https://github.com/rubocop/rubocop-performance]
+  gem 'rubocop-performance', '~> 1.26.1', require: false
+
+  # A RuboCop extension focused on enforcing Rails best practices [https://github.com/rubocop/rubocop-rails]
+  gem 'rubocop-rails', '~> 2.34.3', require: false
+
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
 
@@ -60,9 +78,6 @@ group :development, :test do
 
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
   gem "brakeman", require: false
-
-  # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
-  gem "rubocop-rails-omakase", require: false
 end
 
 group :development do
