@@ -42,6 +42,12 @@ gem "thruster", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 1.2"
 
+# Authorization gem [https://github.com/CanCanCommunity/cancancan]
+gem 'cancancan', '~> 3.6.1'
+
+# A simple role management library for Rails [https://github.com/rolify/rolify]
+gem 'rolify', '~> 6.0.1'
+
 # Authentication gem [https://github.com/heartcombo/devise]
 gem "devise", "~> 5.0.3"
 
