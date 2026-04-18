@@ -58,7 +58,7 @@ group :development, :test do
   gem 'factory_bot_rails', '~> 6.5.1'
 
   # A library for generating fake data, such as names, addresses, and phone numbers [https://github.com/faker-ruby/faker]
-  gem 'faker', '~> 3.6.1'
+  gem 'faker', '~> 3.8.0'
 
   # The testing framework for Rails [https://github.com/rspec/rspec-rails]
   gem 'rspec-rails', '~> 8.0.4'
