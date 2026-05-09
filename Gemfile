@@ -51,7 +51,7 @@ gem 'cancancan', '~> 3.6.1'
 gem 'rolify', '~> 6.0.1'
 
 # Authentication gem [https://github.com/heartcombo/devise]
-gem 'devise', '~> 5.0.3'
+gem 'devise', '~> 5.0.4'
 
 group :development, :test do
   # A library for setting up test objects as factories [https://github.com/thoughtbot/factory_bot_rails]
