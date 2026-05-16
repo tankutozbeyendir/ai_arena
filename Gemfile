@@ -64,7 +64,7 @@ group :development, :test do
   gem 'rspec-rails', '~> 8.0.4'
 
   # A Ruby static code analyzer (linter) and code formatter [https://github.com/rubocop/rubocop]
-  gem 'rubocop', '~> 1.86.0'
+  gem 'rubocop', '~> 1.86.2'
 
   # A RuboCop extension focused on code performance [https://github.com/rubocop/rubocop-performance]
   gem 'rubocop-performance', '~> 1.26.1', require: false
