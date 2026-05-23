@@ -70,7 +70,7 @@ group :development, :test do
   gem 'rubocop-performance', '~> 1.26.1', require: false
 
   # A RuboCop extension focused on enforcing Rails best practices [https://github.com/rubocop/rubocop-rails]
-  gem 'rubocop-rails', '~> 2.34.3', require: false
+  gem 'rubocop-rails', '~> 2.35.2', require: false
 
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem 'debug', platforms: %i[mri windows], require: 'debug/prelude'
